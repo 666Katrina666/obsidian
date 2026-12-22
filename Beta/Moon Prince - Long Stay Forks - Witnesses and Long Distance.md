@@ -6,6 +6,7 @@
 
 ---
 # Идея развилка 1
+# 1
 > [!question]- Запрос 1
 > # **Moon Prince — Long Stay: Witnesses**
 >
@@ -48,7 +49,8 @@
 
 
 
-# Идея развилка 2
+## Идея развилка 2
+# 2
 > [!question]- Запрос 2
 > # **Moon Prince — Long Distance**
 >
